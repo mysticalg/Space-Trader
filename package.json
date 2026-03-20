@@ -1,0 +1,19 @@
+{
+  "name": "space-trader",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev --workspace @space-trader/client",
+    "dev:server": "npm run dev --workspace @space-trader/server",
+    "build:shared": "npm run build --workspace @space-trader/shared",
+    "build:client": "npm run build --workspace @space-trader/client",
+    "build:server": "npm run build --workspace @space-trader/server",
+    "test:server": "npm run test --workspace @space-trader/server",
+    "build": "npm run build:shared && npm run build:client && npm run build:server",
+    "test": "npm run test:server"
+  }
+}
