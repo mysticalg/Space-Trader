@@ -134,3 +134,5 @@ The server scaffold now includes in-memory economy flows for development:
 - Desktop and mobile share the same gameplay systems, with UI and input adapting by device.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
