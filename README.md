@@ -132,3 +132,5 @@ The server scaffold now includes in-memory economy flows for development:
 - Player level uses a dynamic experience curve with a level cap of 60.
 - The starter planet is the main social hub where all new players spawn.
 - Desktop and mobile share the same gameplay systems, with UI and input adapting by device.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
